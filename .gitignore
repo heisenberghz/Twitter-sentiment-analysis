@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Streamlit cache
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models / artifacts (large)
+*.pkl
+
+# Training/test datasets (large)
+*.csv
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
